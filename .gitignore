@@ -1,0 +1,28 @@
+
+# Java compiled files
+*.class
+
+# Maven build folders
+**/target/
+
+# Gradle build folders
+**/build/
+
+# IDE files
+.idea/
+.vscode/
+.settings/
+.project
+.classpath
+
+# Mac system files
+.DS_Store
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.*
+!.env.example
+
